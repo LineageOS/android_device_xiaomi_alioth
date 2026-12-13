@@ -16,6 +16,23 @@
       "message": "Verified - fixes Wifi calling on an SFR sim on alioth",
       "revId": "7e6c8e76809f0c701d1ff55be3e09b1b2fa40007",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3af3c0b9_baa63c91",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 22176
+      },
+      "writtenOn": "2026-12-13T22:27:33Z",
+      "side": 1,
+      "message": "@atom1908@live.ru Hey, could you test this patch on apollon?",
+      "revId": "7e6c8e76809f0c701d1ff55be3e09b1b2fa40007",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
