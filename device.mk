@@ -41,6 +41,9 @@ PRODUCT_PACKAGES += \
     LineageSystemUIOverlayDevice \
     SystemUIOverlayDevice
 
+# RIL
+$(call soong_config_set,xiaomi_kona,ril_hal_qmi_lib,legacy)
+
 # Shipping API level
 PRODUCT_SHIPPING_API_LEVEL := 30
 
