@@ -33,6 +33,23 @@
       "message": "@atom1908@live.ru Hey, could you test this patch on apollon?",
       "revId": "7e6c8e76809f0c701d1ff55be3e09b1b2fa40007",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d8482854_94f326c2",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 3917
+      },
+      "writtenOn": "2026-12-14T22:23:21Z",
+      "side": 1,
+      "message": "Putting this on hold for now: it fixes SFR and Bouygues on my phone, but may break other carriers.\n\nXiaomi\u0027s library picks the carrier list by device and ro.vendor.miui.build.region:\n\n- global, tr: mbn_global.txt\n- eea: mbn_eea.txt\n- ru, id: oem_sw.txt\n- not set: oem_sw_j11.txt\n\nWe don\u0027t set that property, so every alioth would end up on oem_sw_j11.txt. Compared to that list, mbn_eea.txt has 54 more European profiles (e.g. KPN, A1 Austria, Play, Telefonica Spain), and mbn_global.txt has 43 others (e.g. Ukraine, Turkey and much of Latin America).\n\nThe current library can\u0027t write the list at all, so phones probably still use the one their stock ROM has set, and this change would overwrite it. I haven\u0027t confirmed that on a phone with EEA firmware yet.\n\nI found no reliable way to tell the region from the firmware. The plan is to read the list that is already stored in the modem and to set the region to match it before the RIL starts.\n\n519927 only adds the library as an option and isn\u0027t affected.",
+      "revId": "7e6c8e76809f0c701d1ff55be3e09b1b2fa40007",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
